@@ -1,85 +1,83 @@
-const mongoose = require('mongoose');
-const Project = require('./models/Project');
-require('dotenv').config();
+const db = require('./db');
 
 const projects = [
   {
-    title: 'E-commerce Website',
+    title: 'E-commerce Platform',
     description: 'A full-featured online shopping platform with cart, checkout, and payment integration.',
-    image: '🛒',
-    tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-    liveLink: '#',
-    githubLink: '#',
-    featured: true,
-    order: 1
+    image: '/images/projects/ecommerce.svg',
+    tags: JSON.stringify(['React', 'Node.js', 'SQLite', 'Stripe']),
+    liveLink: '',
+    githubLink: '',
+    featured: 1,
+    order_num: 1
   },
   {
     title: 'Food Delivery App',
     description: 'Real-time food ordering system with restaurant management and order tracking.',
-    image: '🍔',
-    tags: ['React', 'Express', 'Socket.io', 'MongoDB'],
-    liveLink: '#',
-    githubLink: '#',
-    featured: true,
-    order: 2
+    image: '/images/projects/food-delivery.svg',
+    tags: JSON.stringify(['React', 'Express', 'Socket.io', 'SQLite']),
+    liveLink: '',
+    githubLink: '',
+    featured: 1,
+    order_num: 2
   },
   {
-    title: 'Coffee Shop Website',
+    title: 'Coffee House Experience',
     description: 'Modern and elegant website for a local coffee shop with online menu and reservations.',
-    image: '☕',
-    tags: ['React', 'Tailwind', 'Framer Motion'],
-    liveLink: '#',
-    githubLink: '#',
-    featured: true,
-    order: 3
+    image: '/images/projects/coffee-shop.svg',
+    tags: JSON.stringify(['Next.js', 'Tailwind CSS', 'Framer Motion']),
+    liveLink: '',
+    githubLink: '',
+    featured: 1,
+    order_num: 3
   },
   {
-    title: 'School Management System',
+    title: 'School Management Portal',
     description: 'Comprehensive system for managing students, teachers, classes, and grades.',
-    image: '🎓',
-    tags: ['React', 'Node.js', 'PostgreSQL'],
-    liveLink: '#',
-    githubLink: '#',
-    featured: false,
-    order: 4
+    image: '/images/projects/school-portal.svg',
+    tags: JSON.stringify(['React', 'Node.js', 'SQLite']),
+    liveLink: '',
+    githubLink: '',
+    featured: 0,
+    order_num: 4
   },
   {
-    title: 'Online Book Store',
+    title: 'Digital Bookstore',
     description: 'Digital bookstore with search, filters, reviews, and secure checkout.',
-    image: '📚',
-    tags: ['React', 'MongoDB', 'Stripe'],
-    liveLink: '#',
-    githubLink: '#',
-    featured: false,
-    order: 5
+    image: '/images/projects/bookstore.svg',
+    tags: JSON.stringify(['React', 'SQLite', 'Stripe']),
+    liveLink: '',
+    githubLink: '',
+    featured: 0,
+    order_num: 5
   }
 ];
 
-async function seedDatabase() {
+function seedDatabase() {
   try {
-    // Connect to MongoDB
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/portfolio');
-    console.log('✅ Connected to MongoDB');
-
     // Clear existing projects
-    await Project.deleteMany({});
-    console.log('🗑️  Cleared existing projects');
+    db.prepare('DELETE FROM projects').run();
+    console.log('🗑️  Cleared existing projects in SQLite');
 
-    // Insert new projects
-    await Project.insertMany(projects);
-    console.log('✅ Seeded projects successfully');
+    const insertStmt = db.prepare(`
+      INSERT INTO projects (title, description, image, tags, liveLink, githubLink, featured, order_num)
+      VALUES (@title, @description, @image, @tags, @liveLink, @githubLink, @featured, @order_num)
+    `);
 
-    // Display projects
-    const allProjects = await Project.find();
-    console.log(`\n📊 Total projects: ${allProjects.length}`);
-    allProjects.forEach(project => {
-      console.log(`  - ${project.title}`);
+    const insertMany = db.transaction((items) => {
+      for (const item of items) insertStmt.run(item);
     });
 
-    process.exit(0);
+    insertMany(projects);
+    console.log('✅ Seeded projects successfully to SQLite');
+
+    const allProjects = db.prepare('SELECT * FROM projects').all();
+    console.log(`\n📊 Total projects in SQLite: ${allProjects.length}`);
+    allProjects.forEach((p) => {
+      console.log(`  - [ID: ${p.id}] ${p.title}`);
+    });
   } catch (error) {
-    console.error('❌ Error seeding database:', error);
-    process.exit(1);
+    console.error('❌ Error seeding SQLite database:', error);
   }
 }
 
