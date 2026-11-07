@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgFood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <filter id="shadowFood" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgFood)"/>
+
+  <!-- Browser Frame -->
+  <g transform="translate(40, 30)" filter="url(#shadowFood)">
+    <rect width="720" height="440" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <path d="M0 12 Q0 0 12 0 L708 0 Q720 0 720 12 L720 40 L0 40 Z" fill="#0f172a"/>
+    <circle cx="24" cy="20" r="5" fill="#ef4444"/>
+    <circle cx="40" cy="20" r="5" fill="#f59e0b"/>
+    <circle cx="56" cy="20" r="5" fill="#10b981"/>
+    <rect x="220" y="10" width="280" height="20" rx="6" fill="#1e293b"/>
+    <text x="360" y="24" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">fooddash.app/order</text>
+
+    <!-- Header -->
+    <rect x="30" y="60" width="130" height="24" rx="6" fill="url(#orangeGrad)"/>
+    <text x="95" y="76" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="12" text-anchor="middle">FOOD DASH</text>
+
+    <!-- Active Delivery Banner -->
+    <rect x="30" y="100" width="660" height="100" rx="10" fill="#312e81" opacity="0.7"/>
+    <circle cx="75" cy="150" r="28" fill="#f97316" opacity="0.2"/>
+    <text x="75" y="158" font-size="28" text-anchor="middle">🛵</text>
+    <text x="125" y="138" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="17">Order #8492 is On the Way!</text>
+    <text x="125" y="162" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="13">Estimated arrival: 14 mins • Courier: Marcus D.</text>
+    <rect x="550" y="135" width="120" height="30" rx="6" fill="#4f46e5"/>
+    <text x="610" y="154" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="11" text-anchor="middle">LIVE MAP</text>
+
+    <!-- Popular Dishes Grid -->
+    <rect x="30" y="220" width="200" height="180" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="45" y="235" width="170" height="90" rx="6" fill="#0f172a"/>
+    <text x="130" y="290" font-size="36" text-anchor="middle">🍔</text>
+    <text x="45" y="348" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Smash Burger Deluxe</text>
+    <text x="45" y="372" fill="#fb923c" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">$12.50</text>
+    <rect x="165" y="358" width="50" height="22" rx="4" fill="#f97316"/>
+    <text x="190" y="373" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Order</text>
+
+    <rect x="260" y="220" width="200" height="180" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="275" y="235" width="170" height="90" rx="6" fill="#0f172a"/>
+    <text x="360" y="290" font-size="36" text-anchor="middle">🍕</text>
+    <text x="275" y="348" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Artisan Truffle Pizza</text>
+    <text x="275" y="372" fill="#fb923c" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">$18.00</text>
+    <rect x="395" y="358" width="50" height="22" rx="4" fill="#f97316"/>
+    <text x="420" y="373" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Order</text>
+
+    <rect x="490" y="220" width="200" height="180" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="505" y="235" width="170" height="90" rx="6" fill="#0f172a"/>
+    <text x="590" y="290" font-size="36" text-anchor="middle">🍜</text>
+    <text x="505" y="348" fill="#f8fafc" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Tokyo Tonkotsu Ramen</text>
+    <text x="505" y="372" fill="#fb923c" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">$15.50</text>
+    <rect x="625" y="358" width="50" height="22" rx="4" fill="#f97316"/>
+    <text x="650" y="373" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Order</text>
+  </g>
+</svg>

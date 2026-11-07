@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgSchool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="shadowSchool" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgSchool)"/>
+
+  <!-- Browser Frame -->
+  <g transform="translate(40, 30)" filter="url(#shadowSchool)">
+    <rect width="720" height="440" rx="12" fill="#134e4a" opacity="0.9" stroke="#115e59" stroke-width="1.5"/>
+    <path d="M0 12 Q0 0 12 0 L708 0 Q720 0 720 12 L720 40 L0 40 Z" fill="#042f2e"/>
+    <circle cx="24" cy="20" r="5" fill="#ef4444"/>
+    <circle cx="40" cy="20" r="5" fill="#f59e0b"/>
+    <circle cx="56" cy="20" r="5" fill="#10b981"/>
+    <rect x="220" y="10" width="280" height="20" rx="6" fill="#134e4a"/>
+    <text x="360" y="24" fill="#5eead4" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">portal.academy.edu/dashboard</text>
+
+    <!-- Header -->
+    <rect x="30" y="60" width="150" height="24" rx="6" fill="url(#tealGrad)"/>
+    <text x="105" y="76" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="12" text-anchor="middle">ACADEMY CLOUD</text>
+
+    <!-- Metrics Row -->
+    <rect x="30" y="100" width="200" height="85" rx="8" fill="#115e59"/>
+    <text x="50" y="130" fill="#ccfbf1" font-family="system-ui, sans-serif" font-size="12">Total Students</text>
+    <text x="50" y="165" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="28">1,420</text>
+
+    <rect x="260" y="100" width="200" height="85" rx="8" fill="#115e59"/>
+    <text x="280" y="130" fill="#ccfbf1" font-family="system-ui, sans-serif" font-size="12">Active Courses</text>
+    <text x="280" y="165" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="28">48</text>
+
+    <rect x="490" y="100" width="200" height="85" rx="8" fill="#115e59"/>
+    <text x="510" y="130" fill="#ccfbf1" font-family="system-ui, sans-serif" font-size="12">Average GPA</text>
+    <text x="510" y="165" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="28">3.85</text>
+
+    <!-- Course Modules Section -->
+    <rect x="30" y="205" width="660" height="195" rx="10" fill="#042f2e" stroke="#115e59"/>
+    <text x="50" y="235" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="15">Recent Course Roster &amp; Schedules</text>
+
+    <!-- Row 1 -->
+    <rect x="50" y="255" width="620" height="38" rx="6" fill="#134e4a"/>
+    <text x="70" y="278" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="600" font-size="13">CS 401 — Advanced Algorithms &amp; Data Structures</text>
+    <text x="480" y="278" fill="#5eead4" font-family="system-ui, sans-serif" font-size="12">Mon, Wed 10:00 AM</text>
+    <rect x="610" y="264" width="50" height="20" rx="4" fill="#0d9488"/>
+    <text x="635" y="277" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">VIEW</text>
+
+    <!-- Row 2 -->
+    <rect x="50" y="303" width="620" height="38" rx="6" fill="#134e4a"/>
+    <text x="70" y="326" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="600" font-size="13">DB 204 — Relational Database Management Systems</text>
+    <text x="480" y="326" fill="#5eead4" font-family="system-ui, sans-serif" font-size="12">Tue, Thu 02:00 PM</text>
+    <rect x="610" y="312" width="50" height="20" rx="4" fill="#0d9488"/>
+    <text x="635" y="325" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">VIEW</text>
+
+    <!-- Row 3 -->
+    <rect x="50" y="351" width="620" height="38" rx="6" fill="#134e4a"/>
+    <text x="70" y="374" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="600" font-size="13">SE 310 — Web Application Engineering &amp; APIs</text>
+    <text x="480" y="374" fill="#5eead4" font-family="system-ui, sans-serif" font-size="12">Friday 09:30 AM</text>
+    <rect x="610" y="360" width="50" height="20" rx="4" fill="#0d9488"/>
+    <text x="635" y="373" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">VIEW</text>
+  </g>
+</svg>

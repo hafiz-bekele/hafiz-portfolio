@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgCoffee" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#291b12"/>
+      <stop offset="100%" stop-color="#140d09"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <filter id="shadowCoffee" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgCoffee)"/>
+
+  <!-- Browser Frame -->
+  <g transform="translate(40, 30)" filter="url(#shadowCoffee)">
+    <rect width="720" height="440" rx="12" fill="#1c1917" stroke="#44403c" stroke-width="1.5"/>
+    <path d="M0 12 Q0 0 12 0 L708 0 Q720 0 720 12 L720 40 L0 40 Z" fill="#0c0a09"/>
+    <circle cx="24" cy="20" r="5" fill="#ef4444"/>
+    <circle cx="40" cy="20" r="5" fill="#f59e0b"/>
+    <circle cx="56" cy="20" r="5" fill="#10b981"/>
+    <rect x="220" y="10" width="280" height="20" rx="6" fill="#1c1917"/>
+    <text x="360" y="24" fill="#78716c" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">roastcraft.coffee/menu</text>
+
+    <!-- Header -->
+    <rect x="30" y="60" width="140" height="24" rx="6" fill="url(#amberGrad)"/>
+    <text x="100" y="76" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="12" text-anchor="middle">ROAST &amp; CRAFT</text>
+
+    <!-- Hero Showcase -->
+    <rect x="30" y="100" width="660" height="110" rx="10" fill="#292524" opacity="0.8"/>
+    <text x="60" y="142" fill="#fef3c7" font-family="system-ui, sans-serif" font-weight="bold" font-size="22">Single-Origin Ethiopian Yirgacheffe</text>
+    <text x="60" y="168" fill="#d6d3d1" font-family="system-ui, sans-serif" font-size="13">Notes of bergamot, floral jasmine, and ripe peach • Freshly roasted</text>
+    <rect x="60" y="182" width="120" height="20" rx="4" fill="#d97706"/>
+    <text x="120" y="196" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="bold" font-size="10" text-anchor="middle">BOOK TASTING</text>
+
+    <!-- Menu Cards -->
+    <rect x="30" y="230" width="200" height="170" rx="8" fill="#292524" stroke="#44403c"/>
+    <rect x="45" y="245" width="170" height="85" rx="6" fill="#1c1917"/>
+    <text x="130" y="295" font-size="36" text-anchor="middle">☕</text>
+    <text x="45" y="350" fill="#f5f5f4" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Flat White Reserve</text>
+    <text x="45" y="375" fill="#f59e0b" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">$4.75</text>
+    <rect x="165" y="360" width="50" height="22" rx="4" fill="#d97706"/>
+    <text x="190" y="375" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Order</text>
+
+    <rect x="260" y="230" width="200" height="170" rx="8" fill="#292524" stroke="#44403c"/>
+    <rect x="275" y="245" width="170" height="85" rx="6" fill="#1c1917"/>
+    <text x="360" y="295" font-size="36" text-anchor="middle">🧊</text>
+    <text x="275" y="350" fill="#f5f5f4" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Nitro Cold Brew</text>
+    <text x="275" y="375" fill="#f59e0b" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">$5.25</text>
+    <rect x="395" y="360" width="50" height="22" rx="4" fill="#d97706"/>
+    <text x="420" y="375" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Order</text>
+
+    <rect x="490" y="230" width="200" height="170" rx="8" fill="#292524" stroke="#44403c"/>
+    <rect x="505" y="245" width="170" height="85" rx="6" fill="#1c1917"/>
+    <text x="590" y="295" font-size="36" text-anchor="middle">🥐</text>
+    <text x="505" y="350" fill="#f5f5f4" font-family="system-ui, sans-serif" font-weight="600" font-size="13">Almond Croissant</text>
+    <text x="505" y="375" fill="#f59e0b" font-family="system-ui, sans-serif" font-weight="bold" font-size="14">$4.20</text>
+    <rect x="625" y="360" width="50" height="22" rx="4" fill="#d97706"/>
+    <text x="650" y="375" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Order</text>
+  </g>
+</svg>
